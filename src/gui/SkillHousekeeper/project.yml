@@ -1,0 +1,31 @@
+name: SkillHousekeeper
+options:
+  bundleIdPrefix: com.foeminakay
+  deploymentTarget:
+    macOS: "14.0"
+  xcodeVersion: "15.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+
+targets:
+  SkillHousekeeper:
+    type: application
+    platform: macOS
+    sources:
+      - Sources
+    settings:
+      base:
+        INFOPLIST_FILE: ""
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.foeminakay.skill-housekeeper
+        PRODUCT_NAME: "Skill Housekeeper"
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: 1
+        DEVELOPMENT_TEAM: ""
+        ENABLE_HARDENED_RUNTIME: YES
+    entitlements:
+      path: SkillHousekeeper.entitlements
+    info:
+      path: Info.plist
