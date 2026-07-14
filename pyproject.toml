@@ -1,5 +1,5 @@
 [project]
-name = "skill-housekeeper"
+name = "skillbutler"
 version = "0.1.0"
 description = "macOS 本地 AI Agent Skill 统一管理器"
 readme = "README.md"

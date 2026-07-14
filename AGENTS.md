@@ -1,8 +1,8 @@
-# AGENTS.md — skill-housekeeper 开发规范
+# AGENTS.md — skillbutler 开发规范
 
 ## 项目定位
 
-skill-housekeeper：macOS 本地 AI Agent Skill 统一管理器。
+skillbutler：macOS 本地 AI Agent Skill 统一管理器。
 - **Python CLI** + **原生 macOS SwiftUI GUI**
 - 自动检测本地 AI Agent → 统一管理 Skill → 按需同步
 
@@ -20,7 +20,7 @@ skill-housekeeper：macOS 本地 AI Agent Skill 统一管理器。
 ## 代码结构
 
 ```
-skill-housekeeper/
+skillbutler/
 ├── docs/                 # 所有文档
 ├── src/
 │   ├── __init__.py

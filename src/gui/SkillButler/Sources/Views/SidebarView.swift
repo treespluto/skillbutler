@@ -15,7 +15,7 @@ struct SidebarView: View {
                 HStack {
                     Image(systemName: "house.fill")
                         .font(.system(size: 14))
-                    Text("skill-housekeeper")
+                    Text("skillbutler")
                         .font(.system(size: 12, weight: .semibold))
                         .foregroundStyle(.secondary)
                 }

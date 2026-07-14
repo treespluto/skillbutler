@@ -1,4 +1,4 @@
-# skill-housekeeper 架构设计
+# skillbutler 架构设计
 
 ## 定位
 
@@ -179,7 +179,7 @@ Commands:
   
   skh doctor                # 健康检查
   skh config                # 查看/修改配置
-  skh init                  # 初始化 skill-housekeeper
+  skh init                  # 初始化 skillbutler
 ```
 
 ## GUI 设计方向

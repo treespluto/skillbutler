@@ -2,11 +2,11 @@
 import PackageDescription
 
 let package = Package(
-    name: "SkillHousekeeper",
+    name: "SkillButler",
     platforms: [.macOS(.v14)],
     targets: [
         .executableTarget(
-            name: "SkillHousekeeper",
+            name: "SkillButler",
             path: "Sources"
         )
     ]

@@ -1,6 +1,6 @@
 """GUI 模块 —— SwiftUI 原生 macOS 应用.
 
-本项目 GUI 采用独立的 Xcode 项目 (skill-housekeeper.xcodeproj)，
+本项目 GUI 采用独立的 Xcode 项目 (skillbutler.xcodeproj)，
 通过 Python subprocess 调用 CLI 获取数据。
 
 此目录存放：

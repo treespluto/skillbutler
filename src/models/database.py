@@ -16,12 +16,12 @@ class DatabaseConfig:
 
 
 def get_default_config() -> DatabaseConfig:
-    """获取默认配置 —— 数据存储在 ~/.skill-housekeeper/."""
+    """获取默认配置 —— 数据存储在 ~/.skillbutler/."""
     home = Path.home()
-    data_dir = home / ".skill-housekeeper"
+    data_dir = home / ".skillbutler"
     data_dir.mkdir(parents=True, exist_ok=True)
     return DatabaseConfig(
-        db_path=data_dir / "skill-housekeeper.db",
+        db_path=data_dir / "skillbutler.db",
         data_dir=data_dir,
     )
 

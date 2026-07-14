@@ -41,13 +41,13 @@
 | GUI | SwiftUI 原生 | 你强调的美观 + 原生体验 |
 | ORM | 无（直接用 sqlite3） | 拒绝重量级依赖 |
 | 同步方式 | symlink（默认）+ copy | 参考 skills-manager |
-| 存储位置 | `~/.skill-housekeeper/` | 遵循 macOS 惯例 |
+| 存储位置 | `~/.skillbutler/` | 遵循 macOS 惯例 |
 | 包管理 | pipx | 隔离环境 |
 
 ## 文件结构
 
 ```
-skill-housekeeper/
+skillbutler/
 ├── docs/
 │   ├── research-competitors.md    # 竞品调研
 │   ├── agent-formats-research.md  # Agent 格式调研
@@ -94,7 +94,7 @@ skill-housekeeper/
 ### 你的第一步
 
 ```bash
-cd /Users/foeminakay/PycharmProjects/skill-housekeeper
+cd /Users/foeminakay/PycharmProjects/skillbutler
 pip install -e ".[dev]"
 pytest  # 运行测试——应该全绿
 ```

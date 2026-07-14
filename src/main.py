@@ -1,4 +1,4 @@
-"""skill-housekeeper CLI 入口."""
+"""skillbutler CLI 入口."""
 
 from .cli.commands import cli
 

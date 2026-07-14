@@ -25,7 +25,7 @@ struct GeneralSettingsView: View {
         Form {
             Section {
                 HStack {
-                    Text("skill-housekeeper")
+                    Text("skillbutler")
                         .font(.system(size: 13, weight: .semibold))
                     Spacer()
                     Text("v0.1.0")
@@ -35,7 +35,7 @@ struct GeneralSettingsView: View {
                     Text("数据库")
                         .font(.system(size: 12))
                     Spacer()
-                    Text("~/.skill-housekeeper/skill-housekeeper.db")
+                    Text("~/.skillbutler/skillbutler.db")
                         .font(.system(size: 11, design: .monospaced))
                         .foregroundStyle(.tertiary)
                 }

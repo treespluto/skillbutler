@@ -65,7 +65,7 @@ def json_option(f):
 @click.group()
 @click.version_option(version="0.1.0", prog_name="skh")
 def cli():
-    """🏠 skill-housekeeper —— macOS 本地 AI Agent Skill 统一管理器."""
+    """🏠 skillbutler —— macOS 本地 AI Agent Skill 统一管理器."""
 
 
 # ── list / search / info ──────────────────────────────────────
@@ -573,7 +573,7 @@ def doctor(json_mode: bool):
             "summary": f"{sum(1 for c in checks if c['status'] == 'ok')}/{len(checks)} 项正常",
         })
     else:
-        click.echo("\n🩺 skill-housekeeper 健康检查\n")
+        click.echo("\n🩺 skillbutler 健康检查\n")
         for c in checks:
             icon = "✅" if c["status"] == "ok" else ("⚠️" if c["status"] == "warn" else "❌")
             msg = f"  {icon} {c['name']}"

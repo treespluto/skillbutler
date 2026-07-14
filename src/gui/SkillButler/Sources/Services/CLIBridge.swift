@@ -95,7 +95,7 @@ final class CLIBridge {
             }
             url.deleteLastPathComponent()
         }
-        return NSHomeDirectory() + "/MyProjects/skill-housekeeper"
+        return NSHomeDirectory() + "/MyProjects/skillbutler"
     }
 
     private static func findExecutable(_ name: String) -> String? {
